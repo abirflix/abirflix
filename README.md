@@ -33,4 +33,3 @@ I'm starting to share my website and app projects here. New work will be added a
 [![Fiverr](https://img.shields.io/badge/Hire_me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/abirflix)
 [![Upwork](https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ba265531e7b0029b)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abir-rahman-a06186251/)
-[![All links](https://img.shields.io/badge/All_my_links-1F5BE8?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/abirflix)
