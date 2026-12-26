@@ -26,10 +26,18 @@ I help small businesses get online with fast, clean websites and apps that are e
 
 ## 📂 On this GitHub
 
-I'm starting to share my website and app projects here. New work will be added as I build it.
+My portfolio is live at **[abirflix.github.io](https://abirflix.github.io)**, with ten client projects and everything I can build for you. New work will be added as I build it.
+
+- [WordPress and Elementor developer](https://abirflix.github.io/wordpress-elementor-developer.html)
+- [WooCommerce developer](https://abirflix.github.io/woocommerce-developer.html)
+- [Full stack web app developer](https://abirflix.github.io/full-stack-web-app-developer.html)
+- [AI chatbot and AI app developer](https://abirflix.github.io/ai-chatbot-ai-app-developer.html)
+- [AI automation with n8n, Zapier and GoHighLevel](https://abirflix.github.io/ai-automation-n8n-zapier-gohighlevel.html)
 
 ## 🤝 Let's work together
 
+[![Portfolio](https://img.shields.io/badge/See_my_portfolio-1F5BE8?style=for-the-badge)](https://abirflix.github.io)
 [![Fiverr](https://img.shields.io/badge/Hire_me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/abirflix)
 [![Upwork](https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ba265531e7b0029b)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abir-rahman-a06186251/)
+[![All links](https://img.shields.io/badge/All_my_links-1F5BE8?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/abirflix)
